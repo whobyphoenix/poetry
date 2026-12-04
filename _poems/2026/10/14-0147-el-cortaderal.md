@@ -1,6 +1,7 @@
 ---
 poem_title: "El cortaderal."
 authors: phoenix
+books: las-agujas
 images: 14-0147-1.jpg, 14-0147-2.jpg
 text: |
    El expríncipe de los pantanos,

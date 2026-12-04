@@ -1,5 +1,6 @@
 ---
 authors: phoenix
+books: las-agujas
 images: 06-1747-1.jpg
 text: |
    Yo soy el secretario ideal:

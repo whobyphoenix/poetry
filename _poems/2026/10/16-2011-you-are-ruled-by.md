@@ -1,5 +1,6 @@
 ---
 authors: phoenix
+books: sine-quem-non
 images: 16-2011-1.jpg, 16-2011-2.jpg, 16-2011-3.jpg
 text: |
    You are ruled by your bog.
