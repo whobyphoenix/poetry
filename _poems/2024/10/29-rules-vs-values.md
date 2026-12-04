@@ -1,7 +1,7 @@
 ---
 poem_title: "Rules vs Values."
 authors: phoenix
-books: strange-days-shards
+books: lengthies
 text: |
    Don't kill.
    Don't steal.
