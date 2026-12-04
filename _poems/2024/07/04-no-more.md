@@ -1,7 +1,6 @@
 ---
 poem_title: "NO MORE."
 authors: phoenix
-books: drowning-admiration
 text: |
   У женщины - дочь,
   У дочери - живот,

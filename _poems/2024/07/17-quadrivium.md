@@ -10,5 +10,5 @@ text: |
   "A fronte praceipitium a tergo lupi"...
   Of course, it's never binary -
   You can also force time to stop
-  Or learn how to fly.
+  Or learn to fly.
 ---

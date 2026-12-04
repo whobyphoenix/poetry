@@ -1,7 +1,6 @@
 ---
 poem_title: "Downal wyth Bluddy Behg Hid!"
 authors: phoenix
-books: tunnel-vision
 text: |
    Down with the bloody Red Queen!
    Rise up, gallymoggers, and sing.

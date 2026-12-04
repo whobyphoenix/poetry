@@ -1,7 +1,6 @@
 ---
 poem_title: "Курская область."
 authors: phoenix
-books: weird-fishes
 text: |
   Толпа суммирует людей
   Векторно,

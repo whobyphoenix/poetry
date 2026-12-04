@@ -1,7 +1,6 @@
 ---
 poem_title: "Вы не понимаете..."
 authors: phoenix
-books: weird-fishes
 text: |
   С его точки зрения,
   Он летел, как стрела,

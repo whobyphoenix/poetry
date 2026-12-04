@@ -1,7 +1,6 @@
 ---
 poem_title: "Mudhamate."
 authors: phoenix
-books: unmeltable-mist
 text: |
   My foolish heart
   Doesn't know how to sing.

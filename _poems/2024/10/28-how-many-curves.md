@@ -1,7 +1,6 @@
 ---
 poem_title: "Сколько кривых можно провести через три точки?"
 authors: phoenix
-books: strange-days-shards
 text: |
    Хорошо.
    Я сама

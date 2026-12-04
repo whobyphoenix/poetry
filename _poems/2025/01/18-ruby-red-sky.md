@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: tunnel-vision
 text: |
    The sky is ruby red.
    It appears to be sunset.

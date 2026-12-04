@@ -1,7 +1,6 @@
 ---
 poem_title: "Иное."
 authors: phoenix
-books: drowning-admiration
 text: |
   Лица, лица и кресты,
   И ненужные цветы;

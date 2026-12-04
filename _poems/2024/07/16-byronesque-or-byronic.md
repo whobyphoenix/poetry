@@ -1,7 +1,6 @@
 ---
 poem_title: "Byronesque or byronic?"
 authors: phoenix
-books: flashlight-in-the-dark
 text: |
   God is a poli!
   That's why that angel has fallen.

@@ -1,7 +1,6 @@
 ---
 poem_title: "Ходячий замок."
 authors: phoenix
-books: tunnel-vision
 text: |
    Опять проливной дождь...
    В январе? Серьёзно?

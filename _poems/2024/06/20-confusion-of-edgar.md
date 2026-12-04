@@ -1,7 +1,6 @@
 ---
 poem_title: "Путаница Эдгара."
 authors: phoenix
-books: drowning-admiration
 text: |
   Ураганом погнуло ограды,
   Но древним камням всё равно.

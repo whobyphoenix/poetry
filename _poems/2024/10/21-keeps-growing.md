@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: unsinkable
 text: |
    I want so much
    And at the same time nothing at all.

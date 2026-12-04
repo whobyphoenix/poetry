@@ -1,7 +1,6 @@
 ---
 poem_title: "Palimpsest."
 authors: phoenix
-books: las-agujas
 text: |
    "- J'ai perdu quatre pistolets
    et deux grands couteaux.

@@ -1,7 +1,6 @@
 ---
 poem_title: "Wanderer."
 authors: phoenix
-books: weird-fishes
 text: |
   Мне было так уютно
   В оранжевой стране,

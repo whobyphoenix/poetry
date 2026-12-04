@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: tunnel-vision
 text: |
    A being of twilight,
    I know the white sand

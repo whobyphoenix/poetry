@@ -1,7 +1,6 @@
 ---
 poem_title: "The Blaze Star."
 authors: phoenix
-books: weird-fishes
 text: |
   So, maybe,
   It's not an ascension or a fall

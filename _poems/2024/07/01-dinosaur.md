@@ -7,16 +7,17 @@ text: |
   Let's for a minute suppose
   It somehow happened.
   Your brain is so predisposed
-  To treating it as impossible, that
-  Even if a miracle stares right at you,
-  It's to be overlooked and ignored:
+  To treating it as impossible that
+  Even if there’s a miracle you’re staring right at,
+  It's overlooked and ignored:
   You'd rather accept
   Whatever perfectly reasonable rationalization
-  Pops in your head
+  Pops into your head
   Than the report of your own eyes,
   And only later,
   Maybe at night,
   When you're no longer
   In the mode of fight-or-flight
-  You'd allow yourself to wonder...
+  You'd allow yourself to wonder
+  And write a poem soon after...
 ---

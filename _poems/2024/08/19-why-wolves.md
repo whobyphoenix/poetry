@@ -1,7 +1,6 @@
 ---
 poem_title: "They will."
 authors: phoenix
-books: unmeltable-mist
 text: |
   The part I hate the most
   Is this obsessive guessing.

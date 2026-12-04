@@ -1,7 +1,6 @@
 ---
 poem_title: "None of us deserving the cruelty or the grace."
 authors: phoenix
-books: unsinkable
 text: |
    Why do you make me feel things
    Again?

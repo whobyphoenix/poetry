@@ -1,5 +1,6 @@
 ---
 authors: phoenix
+books: las-agujas
 images: 07-1409-1.jpg
 text: |
    Je ne regrette rien:

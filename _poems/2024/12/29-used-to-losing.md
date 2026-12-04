@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: cobwebs-experiments
 text: |   
    Perhaps, you worry,
    That I might just win?

@@ -1,7 +1,6 @@
 ---
 poem_title: "Just another word for ignorance."
 authors: phoenix
-books: drowning-admiration
 text: |
   Так много людей, кто как дети -
   Боятся всего на свете:

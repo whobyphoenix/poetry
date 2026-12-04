@@ -1,7 +1,6 @@
 ---
 poem_title: "\"И вдруг повалил хлопьями,"
 authors: phoenix
-books: lucky-or-brave
 text: |
    Сделалась метель"...
    Ну какая метель в лабиринте

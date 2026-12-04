@@ -1,7 +1,6 @@
 ---
 poem_title: "Инцидент исперчен, обелиск испещрён, огонь возвращён."
 authors: phoenix
-books: lucky-or-brave
 text: |
    Слово огня
       не оставит меня.

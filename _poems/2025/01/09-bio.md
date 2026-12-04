@@ -1,7 +1,6 @@
 ---
 poem_title: "BIO"
 authors: phoenix
-books: tunnel-vision
 text: |
    An estranged acolyte,
    Holding a candle in sunlight,

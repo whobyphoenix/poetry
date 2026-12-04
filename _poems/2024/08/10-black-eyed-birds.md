@@ -1,7 +1,6 @@
 ---
 poem_title: "Выклюют черным клювом алмаз."
 authors: phoenix
-books: weird-fishes
 text: |
   Глаза у птиц поменяли цвет
   Я отчётливо помню, что у голубей

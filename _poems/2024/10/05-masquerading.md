@@ -22,7 +22,7 @@ text: |
    The explanations you never provided
    Make me seem so inadequate.
    "Understanding is not required."
-   Yes, my dear Vorlon,
+   Yes, my Guide, my dear Vorlon,
    You sculpture and mold
    And I'm never told
    The "why"-answers, only "what".

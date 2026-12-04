@@ -1,7 +1,6 @@
 ---
 poem_title: "Почти летнее полнолуние."
 authors: phoenix
-books: unsinkable
 text: |
    А в сентябре меня преследуют
    Чёрные коты и котята,

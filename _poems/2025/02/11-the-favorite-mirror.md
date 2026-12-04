@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: lucky-or-brave
 text: |
    Maybe it's time to self-admit
    that I've changed a few things.

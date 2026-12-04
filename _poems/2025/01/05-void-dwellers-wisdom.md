@@ -1,7 +1,6 @@
 ---
 poem_title: "Wisdom of those dwelling in a void boundless as a nether sky."
 authors: phoenix
-books: tunnel-vision
 text: |
    No bird soars too high
    When on her own wings.

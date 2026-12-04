@@ -1,7 +1,6 @@
 ---
 poem_title: "Need you for smth"
 authors: phoenix
-books: las-agujas
 text: |
    Остекленяю собою окно.
    Рамы дерево подо мной

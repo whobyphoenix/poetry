@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: tunnel-vision
 text: |
    My favorite bird is back:
    Welcome, honey.

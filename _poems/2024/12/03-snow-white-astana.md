@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: cobwebs-experiments
 text: |   
    Астана белоснежна.
    Свежий навьюжен снег -

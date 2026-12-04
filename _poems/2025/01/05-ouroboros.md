@@ -1,7 +1,6 @@
 ---
 poem_title: "f(f) = f"
 authors: phoenix
-books: tunnel-vision
 text: |
    Is ouroboros
    A phoenix's projection

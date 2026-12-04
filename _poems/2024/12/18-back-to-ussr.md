@@ -1,7 +1,6 @@
 ---
 poem_title: "Back to USSR."
 authors: phoenix
-books: cobwebs-experiments
 text: |   
    Бабушки, дедушки,
    С палочками, без:

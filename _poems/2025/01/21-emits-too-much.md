@@ -1,7 +1,6 @@
 ---
 poem_title: "Jozu Des Gamete Ne."
 authors: phoenix
-books: tunnel-vision
 text: |
    Не сметь.
    Веник липы превращается в плеть.

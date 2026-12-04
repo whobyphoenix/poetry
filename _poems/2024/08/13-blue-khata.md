@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: weird-fishes
 text: |
   All the petals of my mind
   Are driving me insane,

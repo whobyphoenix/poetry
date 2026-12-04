@@ -1,7 +1,6 @@
 ---
 poem_title: "По дороге."
 authors: phoenix
-books: drowning-admiration
 text: |
   Дерево ищет Джаз.
   Девушка решает загадки

@@ -1,7 +1,6 @@
 ---
 poem_title: "Или плохой перевод."
 authors: phoenix
-books: drowning-admiration
 text: |
   Лгал
   Тот, кто назвал

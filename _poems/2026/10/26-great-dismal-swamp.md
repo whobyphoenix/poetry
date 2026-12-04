@@ -18,9 +18,9 @@ text: |
    and a croc.
    Great buskins and socks!
    Not a moment later,
-   she insisted he make her an honest alligator;
+   she insisted he makes her an honest alligator;
    was either that or singing soprano —
-   he couldn't say no.
+   couldn't say no.
    So here we go:
    decades of
    abuse in the great dismal swamp,

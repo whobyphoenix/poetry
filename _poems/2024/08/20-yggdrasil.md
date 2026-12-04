@@ -1,7 +1,6 @@
 ---
 poem_title: "'Наблюдая смерть точнее' или 'Игдрасила ветка вечна'."
 authors: phoenix
-books: unmeltable-mist
 text: |
   Наблюдая
     из плюс одного измерения,

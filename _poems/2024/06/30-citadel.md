@@ -1,7 +1,6 @@
 ---
 poem_title: "Цитадель."
 authors: phoenix
-books: drowning-admiration
 text: |
   Вижу дрожь
   Мерцающих звёзд

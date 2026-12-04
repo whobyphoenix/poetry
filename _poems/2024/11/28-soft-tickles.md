@@ -1,7 +1,6 @@
 ---
 poem_title: "What was it?"
 authors: phoenix
-books: cobwebs-experiments
 text: |   
    Такое странное чувство -
    Теплоты
@@ -11,4 +10,6 @@ text: |
    И нет никакой причины.
    Должно быть, это у тебя,
    И счастлив ты.
+commentary: |
+   I hope it was something related to parenting, and now what I fear the most.
 ---

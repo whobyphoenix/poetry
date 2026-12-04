@@ -1,7 +1,6 @@
 ---
 poem_title: "Their ideals."
 authors: phoenix
-books: drowning-admiration
 text: |
   Land of the brave my ass...
   "Power to the people"? 🤷 Never heard of it.

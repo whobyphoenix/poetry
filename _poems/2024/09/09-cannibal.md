@@ -1,7 +1,6 @@
 ---
 poem_title: "Людоеду."
 authors: phoenix
-books: unsinkable
 text: |
    Будь ты проклят, упырь,
    Со всеми

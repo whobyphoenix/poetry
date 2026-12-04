@@ -1,7 +1,6 @@
 ---
 poem_title: "Darkness."
 authors: phoenix
-books: unsinkable
 text: |
    Negation of light,
    Obstruction of mind,

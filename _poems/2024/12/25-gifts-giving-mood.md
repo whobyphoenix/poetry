@@ -21,4 +21,6 @@ text: |
    I am forever yours even if you don't claim me.
    I wish you would. And I always wish you happiness.
    You do deserve it. And so do I.
+commentary: |
+   Actually... I am your happiness, and you better recognize it. Or else. Or else we'll both rot in our respective hells.
 ---

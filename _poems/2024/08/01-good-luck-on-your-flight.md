@@ -1,7 +1,6 @@
 ---
 poem_title: "I love you, Baby Blue."
 authors: phoenix
-books: weird-fishes
 text: |
   Begging for mercy, are we?
   You know, you're right to fear me.

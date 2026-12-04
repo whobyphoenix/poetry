@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: unmeltable-mist
 text: |
   Очередная годовщина того,
   Как узурпатор первый раз убил его.

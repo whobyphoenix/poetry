@@ -10,5 +10,5 @@ text: |
    Да-да, можешь даже не упаковывать
    И не повязывать бантик.
 commentary: |
-   Now, a year later, with delivery so delayed, I demand you with the bow and gift wrapped.
+   Now, with delivery so delayed, I demand you with a ribbon and gift wrapped.
 ---

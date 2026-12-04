@@ -1,7 +1,6 @@
 ---
 poem_title: "Ring the bells that still can ring."
 authors: phoenix
-books: unmeltable-mist
 text: |
   "There is a crack in everything",
   Even in mirrors.

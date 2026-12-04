@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: unmeltable-mist
 text: |
   😇 Guess what?
   Maybe I'm a "great Russian poet",

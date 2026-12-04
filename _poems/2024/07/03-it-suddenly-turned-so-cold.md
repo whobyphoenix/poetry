@@ -1,7 +1,6 @@
 ---
 poem_title: "В тот вечер так резко вдруг похолодало."
 authors: phoenix
-books: drowning-admiration
 text: |
   То ли настигают фары скутера,
   То ли Зевс сегодня - папарацци...

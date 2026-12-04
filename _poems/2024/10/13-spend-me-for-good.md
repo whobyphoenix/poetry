@@ -1,7 +1,6 @@
 ---
 poem_title: "And Wimpy says:"
 authors: phoenix
-books: unsinkable
 text: |
    Ah...
    You've been trying to teach me

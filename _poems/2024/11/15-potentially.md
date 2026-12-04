@@ -18,4 +18,6 @@ text: |
    Could keep you as a fantasy
    In my heart and my mind,
    In all of me.
+commentary: |
+   Nope. No plans B, C, etc...
 ---

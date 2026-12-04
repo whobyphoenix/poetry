@@ -1,7 +1,6 @@
 ---
 poem_title: "Benevolence."
 authors: phoenix
-books: unmeltable-mist
 text: |
   The gentlest way
   To move a snail or a worm

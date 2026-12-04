@@ -1,7 +1,6 @@
 ---
 poem_title: "My favourite fable."
 authors: phoenix
-books: flashlight-in-the-dark
 text: |
   It's about this teacher, 
   Who's been preaching 

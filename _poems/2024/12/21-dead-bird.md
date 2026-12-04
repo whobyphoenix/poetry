@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: cobwebs-experiments
 text: |   
    Я нашла тебя в московской чаче,
    Проигравшим финальную битву.

@@ -1,7 +1,6 @@
 ---
 poem_title: "Rarities."
 authors: phoenix
-books: flashlight-in-the-dark
 text: |
   It's funny, how many 
   Four-leaves clovers are there... 

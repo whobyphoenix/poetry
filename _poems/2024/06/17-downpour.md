@@ -1,7 +1,6 @@
 ---
 poem_title: "Лужами сжатый жулик."
 authors: phoenix
-books: drowning-admiration
 text: |
   Стаккато из пузырей
   Под завесью серых струн...

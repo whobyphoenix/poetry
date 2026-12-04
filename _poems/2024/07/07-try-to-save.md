@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: drowning-admiration
 text: |
   Destroying the righteous with the damned...
   Is this what you did back then,

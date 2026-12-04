@@ -1,7 +1,6 @@
 ---
 poem_title: "И всё равно сегодня солнечно и красиво."
 authors: phoenix
-books: cobwebs-experiments
 text: |   
    В Астане новорождённый месяц.
    Должно же это когда-то пройти.

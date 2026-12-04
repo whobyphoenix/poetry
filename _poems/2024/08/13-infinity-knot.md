@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: weird-fishes
 text: |
   Дождь не может определить:
   То ли быть,

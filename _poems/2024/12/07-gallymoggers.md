@@ -1,7 +1,6 @@
 ---
 poem_title: "All mimsy were the borogoves."
 authors: phoenix
-books: cobwebs-experiments
 text: |   
    Kiotchyn, Saganistute, zounder.
    Your moves are making me wonder

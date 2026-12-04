@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: unsinkable
 text: |
    Quite a fit.
    An ultimate accomplishment:

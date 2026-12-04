@@ -1,7 +1,6 @@
 ---
 poem_title: "С днём рожденья!"
 authors: phoenix
-books: flashlight-in-the-dark
 text: |
   Давайте, я просто подслушаю, что ей сказать?
   "Юлия" не так легко рифмовать :)

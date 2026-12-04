@@ -1,7 +1,6 @@
 ---
 poem_title: "Drowning."
 authors: phoenix
-books: drowning-admiration
 text: |
   Clever leaves kneel down... 
   One... Then another... 

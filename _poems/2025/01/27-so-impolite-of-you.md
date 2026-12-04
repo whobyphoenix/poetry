@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: tunnel-vision
 text: |
    Refusing gifts is impolite.
    Even when badly wrapped,

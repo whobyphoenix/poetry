@@ -70,11 +70,11 @@ text: |
    4th tier: non-sentient beings, etc.
 commentary: |
    Actually, these days it's more like this:
-   objective Truth >>
-   Tony’s happiness >>
-   Freedoms > Justice > Peace >>
+   objective truth >>
+   making him happy, myself, up close, in person >>
+   freedoms > justice > peace >>
    a human life >>
    my happiness > my freedom > my life >>
    other living beings >>
-   other stuff.
+   stuff.
 ---

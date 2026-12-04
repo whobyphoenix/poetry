@@ -1,7 +1,6 @@
 ---
 poem_title: "The Shadow."
 authors: phoenix
-books: lengthies
 text: |
   My dear, oh so dear friend,
   I'm ill, oh so very ill.

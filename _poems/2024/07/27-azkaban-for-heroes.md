@@ -1,7 +1,6 @@
 ---
 poem_title: "Azkaban for heroes."
 authors: phoenix
-books: flashlight-in-the-dark
 text: |
   The little boy lost,
   He takes his laws

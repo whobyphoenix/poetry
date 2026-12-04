@@ -1,5 +1,6 @@
 ---
 authors: phoenix
+books: las-agujas
 images: 26-0200-1.jpg
 text: |
    Los gauchitos ya le jugaron
@@ -8,6 +9,6 @@ text: |
    y lo forzaron a jurar obscenidades.
    La anarquía es mi progenitora;
    la botella de ron, la otra.
-
-   (С урду на латынь, ну почти.)
+commentary: |
+   Цой - с урду на латынь, ну почти.
 ---

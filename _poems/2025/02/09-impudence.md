@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: lucky-or-brave
 text: |
    How many entities
    With a pretense at greatness

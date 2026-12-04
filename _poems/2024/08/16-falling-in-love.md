@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: weird-fishes
 text: |
   Помню ли я точный момент?
   Первый - в библиотеке:

@@ -26,5 +26,6 @@ text: |
    Adding to the usual punishment.
    Must be my childish ego
    Crying from under the bench
-   On that train station.
+   On that train station
+   Or from under the train.
 ---

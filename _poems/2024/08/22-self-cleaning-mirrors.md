@@ -1,7 +1,6 @@
 ---
 poem_title: "🍀🌈🦊🌳"
 authors: phoenix
-books: unmeltable-mist
 text: |
   Maybe some of it IS for me.
   Maybe it's a folly

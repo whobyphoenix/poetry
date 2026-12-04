@@ -1,7 +1,6 @@
 ---
 poem_title: "I can't lose it, apparently."
 authors: phoenix
-books: cobwebs-experiments
 text: |   
    I've lost your golden heart -
    Is this a sign?

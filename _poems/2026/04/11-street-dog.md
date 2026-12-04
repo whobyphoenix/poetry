@@ -1,7 +1,6 @@
 ---
 poem_title: "Tramp's song."
 authors: phoenix
-books: las-agujas
 text: |
    I’m not a “good stock”.
    I am a street dog.

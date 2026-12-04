@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: tunnel-vision
 text: |
    Do you hear the wind?
    Snowflakes waltzing in

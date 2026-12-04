@@ -1,5 +1,6 @@
 ---
 authors: phoenix
+books: noir-a-la-russe
 text: |
    Putin's pitiful phonies,
    pesky puppets,
@@ -9,8 +10,6 @@ text: |
    petty privilege-preeners!
    Prepare for the payback and pain:
    power is passing, the people will prevail!
-
-   by my inner Darkwing, the terror that writes in the night, the fly in your vodka…
 commentary: |
    by my inner Darkwing, the terror that writes in the night, the fly in your vodka…
 ---

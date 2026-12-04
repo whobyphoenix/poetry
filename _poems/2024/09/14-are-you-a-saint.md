@@ -1,7 +1,6 @@
 ---
 poem_title: "Are you a saint?"
 authors: phoenix
-books: unsinkable
 text: |
    Why are Gallifreyans double-hearted?..
    And what happens when they give them both away?

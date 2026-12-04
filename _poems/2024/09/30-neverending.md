@@ -1,7 +1,6 @@
 ---
 poem_title: "Neverending."
 authors: phoenix
-books: unsinkable
 text: |
    Золотовалютный резерв тополей
    Тает на глазах,

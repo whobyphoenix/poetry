@@ -1,7 +1,6 @@
 ---
 poem_title: "Учителю."
 authors: phoenix
-books: unmeltable-mist
 text: |
   Не знаю, что это за мир сегодня, 
   Залитый золотым светом,

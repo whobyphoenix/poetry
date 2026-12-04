@@ -1,7 +1,6 @@
 ---
 poem_title: "Today's dream..."
 authors: phoenix
-books: unsinkable
 text: |
    Didn't take that much...
    It was only a touch...

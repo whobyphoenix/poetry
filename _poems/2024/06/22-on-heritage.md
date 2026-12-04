@@ -1,7 +1,6 @@
 ---
 poem_title: "On heritage."
 authors: phoenix
-books: drowning-admiration
 text: |
   My grandma was a witch: she claimed
   She could see the future,

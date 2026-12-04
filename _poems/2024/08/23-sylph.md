@@ -1,7 +1,6 @@
 ---
 poem_title: "A dream sylph."
 authors: phoenix
-books: unmeltable-mist
 text: |
   Когда мне снится,
     что я летаю,

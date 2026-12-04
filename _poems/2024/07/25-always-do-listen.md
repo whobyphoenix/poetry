@@ -1,7 +1,6 @@
 ---
 poem_title: "Spirits never lie. Almost never."
 authors: phoenix
-books: flashlight-in-the-dark
 text: |
   That thing 
   We've heard from the wind

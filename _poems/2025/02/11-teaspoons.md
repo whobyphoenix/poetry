@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: lucky-or-brave
 text: |
    Шуршащие снегом шаги в Астане,
    Ласковый ветер в Пхукете.

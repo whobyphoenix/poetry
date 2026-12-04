@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: strange-days-shards
 text: |
    Время сжалось пружиной.
    Земля беременна войной.

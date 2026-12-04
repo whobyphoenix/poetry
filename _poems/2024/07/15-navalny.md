@@ -1,7 +1,6 @@
 ---
 poem_title: "Навальный."
 authors: phoenix
-books: flashlight-in-the-dark
 text: |
   Дождь поёт вам колыбельную,
   Одеялом радуги укрывает.

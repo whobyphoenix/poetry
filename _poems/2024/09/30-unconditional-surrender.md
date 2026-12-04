@@ -1,7 +1,6 @@
 ---
 poem_title: "Unconditional surrender."
 authors: phoenix
-books: unsinkable
 text: |
    Говорящие осколки,
    Обугленные лоскутки,

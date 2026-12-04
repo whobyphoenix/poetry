@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: lucky-or-brave
 text: |
    Your inner walls and blockades
    don't work even on minors.

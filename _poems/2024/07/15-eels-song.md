@@ -1,7 +1,6 @@
 ---
 poem_title: "Just another Eels' song for the Time."
 authors: phoenix
-books: flashlight-in-the-dark
 text: |
   And all eyes ask:
   "Are you like me?",

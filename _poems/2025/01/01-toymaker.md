@@ -1,7 +1,6 @@
 ---
 poem_title: "Let's play."
 authors: phoenix
-books: tunnel-vision
 text: |
    "I toyed with supernovas,
    Turned galaxies into spinning tops,

@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: drowning-admiration
 text: |
   Вы правда не понимаете,
   Что когда издеваетесь над ними,

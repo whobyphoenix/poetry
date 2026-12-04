@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: tunnel-vision
 text: |
    Midnight in the air.
    Light's dancing on the ceiling.

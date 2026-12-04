@@ -1,7 +1,6 @@
 ---
 poem_title: "Grow up, pt. 2. Abdication."
 authors: phoenix
-books: flashlight-in-the-dark
 text: |
   "Doesn't mean that laws
   Are no more.

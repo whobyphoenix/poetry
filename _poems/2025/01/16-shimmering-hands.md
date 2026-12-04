@@ -1,6 +1,5 @@
 ---
 authors: phoenix
-books: tunnel-vision
 text: |
    Albion’s coast is sick silent;
    While the meadows of bravery faint
