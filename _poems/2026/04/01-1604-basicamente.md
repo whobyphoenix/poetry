@@ -1,5 +1,6 @@
 ---
 authors: phoenix
+books: las-agujas
 images: 01-1604-1.jpg
 text: |
    Basicamente,

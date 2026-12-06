@@ -1,5 +1,6 @@
 ---
 authors: phoenix
+books: sine-quem-non
 images: 28-1029-1.jpg, 28-1029-2.jpg
 text: |
    It seems
@@ -8,7 +9,7 @@ text: |
    just in case.
    Must be nice
    having all the heavens
-   to look after your interests…
+   to look after your affairs…
    I'm back to my assumption
    that you're Ganymede's reincarnation.
    Please make them avoid

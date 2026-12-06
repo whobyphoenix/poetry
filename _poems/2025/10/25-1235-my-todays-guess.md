@@ -1,5 +1,6 @@
 ---
 authors: phoenix
+books: sine-quem-non
 text: |
    My today's guess
    is that it was

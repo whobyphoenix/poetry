@@ -1,5 +1,6 @@
 ---
 authors: phoenix
+books: sine-quem-non
 images: 20-1731-1.jpg
 text: |
    The man with a hidden "H",

@@ -1,9 +1,8 @@
 ---
+poem_title: "For my dark-eyed, stout, and icy-cold, not so young and definitely not bold."
 authors: phoenix
+books: sine-quem-non
 text: |
-   For my dark-eyed, stout, and icy-cold,
-   not so young and definitely not bold.
-
    Tis couple of years since you look at me,
    with your fiery eyes, my muted delight…
    Your hands say "You may

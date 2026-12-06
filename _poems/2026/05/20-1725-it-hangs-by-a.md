@@ -1,4 +1,5 @@
 ---
+poem_title: "The Flame"
 authors: phoenix
 text: |
    It hangs by a thread, a hair thin.
@@ -12,5 +13,5 @@ text: |
    A weightless sensation.
    Dare or glances?
    Truth or consequences?
-   And there goes the flames.
+   And there goes the flame.
 ---

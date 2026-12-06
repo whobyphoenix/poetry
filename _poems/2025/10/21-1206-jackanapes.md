@@ -1,6 +1,7 @@
 ---
 poem_title: "Jackanapes"
 authors: phoenix
+books: sine-quem-non
 images: 21-1206-1.jpg, 21-1206-2.jpg, 21-1206-3.jpg, 21-1206-4.jpg
 text: |
    I admit.

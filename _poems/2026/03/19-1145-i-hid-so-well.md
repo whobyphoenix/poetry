@@ -1,5 +1,6 @@
 ---
 authors: phoenix
+books: sine-quem-non
 text: |
    I hid so well,
    until you saw me,
@@ -23,6 +24,6 @@ text: |
    Today it's Duke and Johnny.
    I still begin my mornings
    with tender, sweet visions
-   of your smile and your eyes, honey.
-   Now who is Consistency?
+   of your smile and your eyes.
+   Now who's Consistency, huh?
 ---

@@ -1,5 +1,6 @@
 ---
 authors: phoenix
+books: sine-quem-non
 text: |
    An indentured man,
    a dainty scoundrel,

@@ -1,5 +1,6 @@
 ---
 authors: phoenix
+books: sine-quem-non
 text: |
    What did I do
    to be so black and blue?
